@@ -1,0 +1,45 @@
+[package]
+name = "sessionleaf"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = { version = "0.4", features = ["serde"] }
+uuid = { version = "1", features = ["v4"] }
+rusqlite = { version = "0.44", features = ["bundled-sqlcipher", "backup"] }
+rfd = "0.17"
+krilla = { version = "0.8", default-features = false, features = ["simple-text"] }
+argon2 = "0.5"
+chacha20poly1305 = "0.10"
+zeroize = { version = "1", features = ["derive"] }
+hex = "0.4"
+blake3 = "1"
+ttf-parser = "0.25"
+fs2 = "0.4"
+anyhow = "1"
+csv = "1"
+rust_xlsxwriter = "0.107"
+calamine = "0.41"
+open = "5"
+tempfile = "3"
+
+[target.'cfg(windows)'.dependencies]
+rusqlite = { version = "0.44", features = ["bundled-sqlcipher-vendored-openssl"] }
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]
+
+[profile.dev]
+debug = 0
+
+[profile.release]
+opt-level = 2
+strip = true
