@@ -1,6 +1,8 @@
 [package]
 name = "sessionleaf"
 version = "0.1.0"
+license = "GPL-3.0-only"
+repository = "https://github.com/artnoage/sessionleaf"
 edition = "2024"
 publish = false
 

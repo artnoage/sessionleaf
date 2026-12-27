@@ -80,3 +80,9 @@ test artifacts. It does not publish releases or notarize macOS builds.
 The backend is Rust with Tauri, rusqlite and SQLCipher. Krilla renders PDFs
 locally using bundled Noto Sans. The interface uses Svelte and TypeScript.
 Selected third-party licenses are in [NOTICE.txt](public/NOTICE.txt).
+
+## License
+
+SessionLeaf is free software under the [GNU General Public License, version 3](LICENSE)
+(GPL-3.0-only). The program is distributed without warranty. Bundled fonts,
+icons and third-party libraries retain their own licenses.

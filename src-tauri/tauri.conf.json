@@ -25,6 +25,8 @@
   },
   "bundle": {
     "active": true,
+    "license": "GPL-3.0-only",
+    "licenseFile": "../LICENSE",
     "shortDescription": "Offline session register for independent counsellors",
     "category": "Business",
     "targets": ["deb", "appimage", "pacman", "nsis", "dmg"],
