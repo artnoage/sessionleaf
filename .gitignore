@@ -1,0 +1,51 @@
+# Build outputs and local dependencies
+target/
+node_modules/
+dist/
+build/
+.svelte-kit/
+src-tauri/gen/
+*.tsbuildinfo
+coverage/
+
+# Editor, OS and browser automation files
+.DS_Store
+Thumbs.db
+*.swp
+*.log
+.playwright-mcp/
+playwright-report/
+test-results/
+
+# Local settings and signing material
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.p8
+
+# Local practice data and generated documents
+*.sqlite
+*.sqlite3
+*.db
+*-wal
+*-shm
+*-journal
+*.backup
+*.sessionleaf
+/data/
+/backups/
+/exports/
+/invoices/
+/receipts/
+
+# Local project briefing and coordination
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+communication*.md
+/PRODUCT.md
+/ARCHITECTURE.md
