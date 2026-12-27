@@ -8,6 +8,12 @@ The interface and invoices support English, German and Greek.
 testing, a privacy and security review and a review of its invoice templates and
 tax scenarios before use with real clients.
 
+[Desktop downloads for Windows, macOS and Linux](https://github.com/artnoage/sessionleaf/releases)
+
+Follow two visits and one payment in [English](docs/demo.md#english),
+[Deutsch](docs/demo.md#deutsch) or [Ελληνικά](docs/demo.md#ελληνικά).
+The screenshots show how a €100 transfer leaves €20 due on a €120 invoice.
+
 ![Fictional sessions with earnings, payments and invoices in the daily register](docs/today.png)
 
 ## Try a day in the demo
